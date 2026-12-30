@@ -613,6 +613,22 @@
       ]
     },
     {
+      "id": "gaseous",
+      "name": "Gaseous",
+      "description": "Game ROM manager with metadata matching and an in-browser emulator.",
+      "version": "1.0.0",
+      "author": "ScaleTail",
+      "compose_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gaseous/compose.yaml",
+      "env_url": "https://raw.githubusercontent.com/tailscale-dev/ScaleTail/main/services/gaseous/.env",
+      "documentation_url": "https://github.com/tailscale-dev/ScaleTail/tree/main/services/gaseous",
+      "icon_url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gaseous.png",
+      "content_hash": "5ad65bdbeff3380fb5e3aee5f1cd1b83f194206d31a79b6134d6a69f92cbf92f",
+      "tags": [
+        "tailscale",
+        "media"
+      ]
+    },
+    {
       "id": "ghost",
       "name": "Ghost",
       "description": "Publishing platform for blogs and newsletters.",

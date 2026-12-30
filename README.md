@@ -127,7 +127,7 @@ Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/iss
 ### Media and entertainment
 
 <details>
-<summary><b>34 services</b>, such as Immich, Jellyfin, and Plex</summary>
+<summary><b>35 services</b>, such as Immich, Jellyfin, and Plex</summary>
 
 | Service            | Description                                                                                          | Link                               |
 | ------------------ | ---------------------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -139,6 +139,7 @@ Is your app missing? [Request it](https://github.com/tailscale-dev/ScaleTail/iss
 | **Configarr**      | Tool that applies YAML settings and TRaSH Guides profiles to Radarr and Sonarr, then exits.          | [Details](services/configarr)      |
 | **FreshRSS**       | RSS and Atom feed reader that uses SQLite, with no separate database server.                         | [Details](services/freshrss)       |
 | **Fusion**         | Lightweight feed reader for RSS, Atom, and JSON feeds, with a Fever API.                             | [Details](services/fusion)         |
+| **Gaseous**        | Game ROM manager with metadata matching and an in-browser emulator.                                  | [Details](services/gaseous)        |
 | **HolyArrs**       | Manager for shows, movies, and music, from requests and downloads to your library, in one app.       | [Details](services/holyarrs)       |
 | **Hytale Server**  | Hytale game server in a community image, for players on your tailnet.                                | [Details](services/hytale-server)  |
 | **ImageMaid**      | Cleaner that removes unused poster and background images from the Plex metadata folder.              | [Details](services/imagemaid)      |
